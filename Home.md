@@ -1,0 +1,4 @@
+Party Data Modeling Wiki!
+As a developer, it is very important to know the foundation level of an application. I have been working on apache ofbiz for more than a month it is a very big framework and it has a very large number of tables. Over the past few that I have started to study more about the data modeling in ofbiz with its party data model.
+During this exercise to get more understanding party data model I have performed certain tasks.
+I have chosen contact of myself from my phone and created JSON data for it this step will help me to analyse the data and store it in key-value pair form like we do in map. Also, JSON is mostly used as body and return responses in API. On the next step stored the JSON data into the ofbiz DB  by creating Insert statement. Also created certain select query to return the desired data. Repeat the same process on a friends data.
