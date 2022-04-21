@@ -38,3 +38,237 @@ I have chosen contact of myself from my phone and created JSON data for it this 
   ]
 }
 `
+## Insert Queries
+SQL’s
+
+SQL for party with person type:
+INSERT INTO PARTY
+            (PARTY_ID,
+             PARTY_TYPE_ID,
+             STATUS_ID)
+VALUES     ("100",
+            "PERSON",
+            "PARTY_ENABLED") 
+
+
+SQL to create value in table person
+INSERT INTO PERSON
+            (PARTY_ID,
+             SALUTATION,
+             FIRST_NAME,
+             LAST_NAME,
+             GENDER,
+             OCCUPATION)
+VALUES      ("100",
+             "MR",
+             "LAKHAN",
+             "DHAKAD",
+             "M",
+             "SOFTWARE ENGINEER") 
+
+
+SQL to create Contact Mech For e-mail
+INSERT INTO CONTACT_MECH
+            (CONTACT_MECH_ID,
+             CONTACT_MECH_TYPE_ID,
+             INFO_STRING)
+VALUES     ("100101",
+            "EMAIL_ADDRESS",
+            "LAKHAN.DHAKAD@HOTWAXSYSTEMS.COM") 
+
+
+
+
+
+
+
+
+SQL to create Contact Mech For Phone Number:
+INSERT INTO CONTACT_MECH
+            (CONTACT_MECH_ID,
+             CONTACT_MECH_TYPE_ID)
+VALUES      ("100102",
+             "TELECOM_NUMBER") 
+
+
+INSERT INTO TELECOM_NUMBER
+            (CONTACT_MECH_ID,
+             COUNTRY_CODE,
+             CONTACT_NUMBER)
+VALUES     ("100102",
+            "+91",
+            "7898912018") 
+
+
+SQL to create Contact Mech For Address
+INSERT INTO CONTACT_MECH
+            (CONTACT_MECH_ID,
+             CONTACT_MECH_TYPE_ID)
+VALUES      ("100103",
+             "POSTAL_ADDRESS") 
+
+
+
+
+INSERT INTO CONTACT_MECH
+            (CONTACT_MECH_ID,
+             CONTACT_MECH_TYPE_ID)
+VALUES      ("100104",
+             "POSTAL_ADDRESS") 
+
+
+INSERT INTO POSTAL_ADDRESS
+            (CONTACT_MECH_ID,
+             TO_NAME,
+             ADDRESS1,
+             ADDRESS2,
+             CITY,
+             POSTAL_CODE,
+             COUNTRY_GEO_ID,
+             STATE_PROVINCE_GEO_ID)
+VALUES     ("100103",
+            "LAKHAN DHAKAD S/O ISHWARLAL DHAKAD",
+            "883 GHATI BALA ROAD",
+            "VILLAGE POST DHAMNAR",
+            "MANDSAUR",
+            "458667",
+            "IND",
+            "MP") 
+
+
+INSERT INTO POSTAL_ADDRESS
+            (CONTACT_MECH_ID,
+             TO_NAME,
+             ADDRESS1,
+             ADDRESS2,
+             CITY,
+             POSTAL_CODE,
+             COUNTRY_GEO_ID,
+             STATE_PROVINCE_GEO_ID)
+VALUES     ("100104",
+            "HOTWAX SYSTEMS",
+            "80 SCHEME NUMBER 78",
+            "PART II, VIJAY NAGARR",
+            "INDORE",
+            "452010",
+            "IND",
+            "MP") 
+
+
+INSERT INTO PARTY_CONTACT_MECH
+            (PARTY_ID,
+             CONTACT_MECH_ID,
+             FROM_DATE)
+VALUES     ("100",
+            "100101",
+            "2022-04-01 08:17:41.000") 
+
+
+INSERT INTO PARTY_CONTACT_MECH
+            (PARTY_ID,
+             CONTACT_MECH_ID,
+             FROM_DATE)
+VALUES     ("100",
+            "100102",
+            "2022-04-01 08:17:41.000") 
+
+
+INSERT INTO PARTY_CONTACT_MECH
+            (PARTY_ID,
+             CONTACT_MECH_ID,
+             FROM_DATE)
+VALUES     ("100",
+            "100103",
+            "2022-04-01 08:17:41.000") 
+
+
+INSERT INTO PARTY_CONTACT_MECH
+            (PARTY_ID,
+             CONTACT_MECH_ID,
+             FROM_DATE)
+VALUES     ("100",
+            "100104",
+            "2022-04-01 08:17:41.000") 
+
+
+INSERT INTO PARTY_CONTACT_MECH_PURPOSE
+            (PARTY_ID,
+             CONTACT_MECH_ID,
+             CONTACT_MECH_PURPOSE_TYPE_ID,
+             FROM_DATE)
+VALUES     ("100",
+            "100101",
+            "PRIMARY_EMAIL",
+            "2022-04-01 08:17:41.000")
+
+
+INSERT INTO PARTY_CONTACT_MECH_PURPOSE
+            (PARTY_ID,
+             CONTACT_MECH_ID,
+             CONTACT_MECH_PURPOSE_TYPE_ID,
+             FROM_DATE)
+VALUES      ("100",
+             "100102",
+             "PHONE_MOBILE",
+             "2022-04-01 08:17:41.000") 
+
+
+
+
+
+
+INSERT INTO PARTY_CONTACT_MECH_PURPOSE
+            (PARTY_ID,
+             CONTACT_MECH_ID,
+             CONTACT_MECH_PURPOSE_TYPE_ID,
+             FROM_DATE)
+VALUES      ("100",
+             "100103",
+             "SHIPPING_LOCATION",
+             "2022-04-01 08:17:41.000") 
+
+
+INSERT INTO PARTY_CONTACT_MECH_PURPOSE
+            (PARTY_ID,
+             CONTACT_MECH_ID,
+             CONTACT_MECH_PURPOSE_TYPE_ID,
+             FROM_DATE)
+VALUES      ("100",
+             "100104",
+             "ALT_SHIP_LOCATION",
+             "2022-04-01 08:17:41.000") 
+
+
+
+Hotwax Systems
+INSERT INTO PARTY
+            (PARTY_ID,
+             PARTY_TYPE_ID,
+             STATUS_ID)
+VALUES      ("200",
+             "PARTY_GROUP",
+             "PARTY_ENABLED") 
+
+
+INSERT INTO PARTY_CONTACT_MECH
+            (PARTY_ID,
+             CONTACT_MECH_ID,
+             FROM_DATE)
+VALUES      ("200",
+             "100104",
+             "2022-04-01 08:17:41.000")
+
+
+
+INSERT INTO PARTY_CONTACT_MECH_PURPOSE
+            (PARTY_ID,
+             CONTACT_MECH_ID,
+             CONTACT_MECH_PURPOSE_TYPE_ID,
+             FROM_DATE)
+VALUES      ("200",
+             "100104",
+             "GENERAL_LOCATION",
+             "2022-04-01 08:17:41.000") 
+
+
+
