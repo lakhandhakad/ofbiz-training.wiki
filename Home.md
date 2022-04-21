@@ -74,7 +74,7 @@ INSERT INTO CONTACT_MECH
              INFO_STRING)
 VALUES     ("100101",
             "EMAIL_ADDRESS",
-            "LAKHAN.DHAKAD@HOTWAXSYSTEMS.COM") 
+            "LAKHAN.DHAKAD@abc.COM") 
 
 
 
@@ -97,7 +97,7 @@ INSERT INTO TELECOM_NUMBER
              CONTACT_NUMBER)
 VALUES     ("100102",
             "+91",
-            "7898912018") 
+            "78XXXXX018") 
 
 
 SQL to create Contact Mech For Address
