@@ -4,7 +4,7 @@ During this exercise to get more understanding party data model I have performed
 I have chosen contact of myself from my phone and created JSON data for it this step will help me to analyze the data and store it in key-value pair form as we do in map. Also, JSON is mostly used as body and return responses in API. In the next step stored the JSON data into the ofbiz DB by creating insert statements. Also created certain select queries to return the desired data. Repeat the same process on friend's data.
 
 
-{
+`{
   "name": "Lakhan Dhakad",
   "contactNo": "7898912018",
   "gender": "M",
@@ -35,7 +35,7 @@ I have chosen contact of myself from my phone and created JSON data for it this 
       "addressType": "Office"
     }
   ]
-}
+}`
 
 ## Insert Queries
 SQL’s
@@ -51,7 +51,7 @@ VALUES     ("100",
 `
 
 SQL to create value in table person
-'INSERT INTO PERSON
+`INSERT INTO PERSON
             (PARTY_ID,
              SALUTATION,
              FIRST_NAME,
@@ -63,59 +63,54 @@ VALUES      ("100",
              "LAKHAN",
              "DHAKAD",
              "M",
-             "SOFTWARE ENGINEER") '
+             "SOFTWARE ENGINEER") `
 
 SQL to create Contact Mech For e-mail
-INSERT INTO CONTACT_MECH
+`INSERT INTO CONTACT_MECH
             (CONTACT_MECH_ID,
              CONTACT_MECH_TYPE_ID,
              INFO_STRING)
 VALUES     ("100101",
             "EMAIL_ADDRESS",
-            "LAKHAN.DHAKAD@abc.COM") 
-
-
-
-
-
+            "LAKHAN.DHAKAD@abc.COM") `
 
 
 
 SQL to create Contact Mech For Phone Number:
-INSERT INTO CONTACT_MECH
+`INSERT INTO CONTACT_MECH
             (CONTACT_MECH_ID,
              CONTACT_MECH_TYPE_ID)
 VALUES      ("100102",
-             "TELECOM_NUMBER") 
+             "TELECOM_NUMBER") `
 
 
-INSERT INTO TELECOM_NUMBER
+`INSERT INTO TELECOM_NUMBER
             (CONTACT_MECH_ID,
              COUNTRY_CODE,
              CONTACT_NUMBER)
 VALUES     ("100102",
             "+91",
-            "78XXXXX018") 
+            "78XXXXX018") `
 
 
 SQL to create Contact Mech For Address
-INSERT INTO CONTACT_MECH
+`INSERT INTO CONTACT_MECH
             (CONTACT_MECH_ID,
              CONTACT_MECH_TYPE_ID)
 VALUES      ("100103",
-             "POSTAL_ADDRESS") 
+             "POSTAL_ADDRESS")` 
 
 
 
 
-INSERT INTO CONTACT_MECH
+`INSERT INTO CONTACT_MECH
             (CONTACT_MECH_ID,
              CONTACT_MECH_TYPE_ID)
 VALUES      ("100104",
-             "POSTAL_ADDRESS") 
+             "POSTAL_ADDRESS") `
 
 
-INSERT INTO POSTAL_ADDRESS
+`INSERT INTO POSTAL_ADDRESS
             (CONTACT_MECH_ID,
              TO_NAME,
              ADDRESS1,
@@ -131,10 +126,10 @@ VALUES     ("100103",
             "MANDSAUR",
             "458667",
             "IND",
-            "MP") 
+            "MP") `
 
 
-INSERT INTO POSTAL_ADDRESS
+`INSERT INTO POSTAL_ADDRESS
             (CONTACT_MECH_ID,
              TO_NAME,
              ADDRESS1,
@@ -150,46 +145,46 @@ VALUES     ("100104",
             "INDORE",
             "452010",
             "IND",
-            "MP") 
+            "MP") `
 
 
-INSERT INTO PARTY_CONTACT_MECH
+`INSERT INTO PARTY_CONTACT_MECH
             (PARTY_ID,
              CONTACT_MECH_ID,
              FROM_DATE)
 VALUES     ("100",
             "100101",
-            "2022-04-01 08:17:41.000") 
+            "2022-04-01 08:17:41.000") `
 
 
-INSERT INTO PARTY_CONTACT_MECH
+`INSERT INTO PARTY_CONTACT_MECH
             (PARTY_ID,
              CONTACT_MECH_ID,
              FROM_DATE)
 VALUES     ("100",
             "100102",
-            "2022-04-01 08:17:41.000") 
+            "2022-04-01 08:17:41.000") `
 
 
-INSERT INTO PARTY_CONTACT_MECH
+`INSERT INTO PARTY_CONTACT_MECH
             (PARTY_ID,
              CONTACT_MECH_ID,
              FROM_DATE)
 VALUES     ("100",
             "100103",
-            "2022-04-01 08:17:41.000") 
+            "2022-04-01 08:17:41.000") `
 
 
-INSERT INTO PARTY_CONTACT_MECH
+`INSERT INTO PARTY_CONTACT_MECH
             (PARTY_ID,
              CONTACT_MECH_ID,
              FROM_DATE)
 VALUES     ("100",
             "100104",
-            "2022-04-01 08:17:41.000") 
+            "2022-04-01 08:17:41.000") `
 
 
-INSERT INTO PARTY_CONTACT_MECH_PURPOSE
+`INSERT INTO PARTY_CONTACT_MECH_PURPOSE
             (PARTY_ID,
              CONTACT_MECH_ID,
              CONTACT_MECH_PURPOSE_TYPE_ID,
@@ -197,10 +192,10 @@ INSERT INTO PARTY_CONTACT_MECH_PURPOSE
 VALUES     ("100",
             "100101",
             "PRIMARY_EMAIL",
-            "2022-04-01 08:17:41.000")
+            "2022-04-01 08:17:41.000")`
 
 
-INSERT INTO PARTY_CONTACT_MECH_PURPOSE
+`INSERT INTO PARTY_CONTACT_MECH_PURPOSE
             (PARTY_ID,
              CONTACT_MECH_ID,
              CONTACT_MECH_PURPOSE_TYPE_ID,
@@ -208,14 +203,14 @@ INSERT INTO PARTY_CONTACT_MECH_PURPOSE
 VALUES      ("100",
              "100102",
              "PHONE_MOBILE",
-             "2022-04-01 08:17:41.000") 
+             "2022-04-01 08:17:41.000") `
 
 
 
 
 
 
-INSERT INTO PARTY_CONTACT_MECH_PURPOSE
+`INSERT INTO PARTY_CONTACT_MECH_PURPOSE
             (PARTY_ID,
              CONTACT_MECH_ID,
              CONTACT_MECH_PURPOSE_TYPE_ID,
@@ -223,10 +218,10 @@ INSERT INTO PARTY_CONTACT_MECH_PURPOSE
 VALUES      ("100",
              "100103",
              "SHIPPING_LOCATION",
-             "2022-04-01 08:17:41.000") 
+             "2022-04-01 08:17:41.000") `
 
 
-INSERT INTO PARTY_CONTACT_MECH_PURPOSE
+`INSERT INTO PARTY_CONTACT_MECH_PURPOSE
             (PARTY_ID,
              CONTACT_MECH_ID,
              CONTACT_MECH_PURPOSE_TYPE_ID,
@@ -234,31 +229,31 @@ INSERT INTO PARTY_CONTACT_MECH_PURPOSE
 VALUES      ("100",
              "100104",
              "ALT_SHIP_LOCATION",
-             "2022-04-01 08:17:41.000") 
+             "2022-04-01 08:17:41.000") `
 
 
 
 Hotwax Systems
-INSERT INTO PARTY
+`INSERT INTO PARTY
             (PARTY_ID,
              PARTY_TYPE_ID,
              STATUS_ID)
 VALUES      ("200",
              "PARTY_GROUP",
-             "PARTY_ENABLED") 
+             "PARTY_ENABLED") `
 
 
-INSERT INTO PARTY_CONTACT_MECH
+`INSERT INTO PARTY_CONTACT_MECH
             (PARTY_ID,
              CONTACT_MECH_ID,
              FROM_DATE)
 VALUES      ("200",
              "100104",
-             "2022-04-01 08:17:41.000")
+             "2022-04-01 08:17:41.000")`
 
 
 
-INSERT INTO PARTY_CONTACT_MECH_PURPOSE
+`INSERT INTO PARTY_CONTACT_MECH_PURPOSE
             (PARTY_ID,
              CONTACT_MECH_ID,
              CONTACT_MECH_PURPOSE_TYPE_ID,
@@ -266,7 +261,7 @@ INSERT INTO PARTY_CONTACT_MECH_PURPOSE
 VALUES      ("200",
              "100104",
              "GENERAL_LOCATION",
-             "2022-04-01 08:17:41.000") 
+             "2022-04-01 08:17:41.000") `
 
 
 
