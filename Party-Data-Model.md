@@ -3,9 +3,8 @@ As a developer, it is very important to know the foundation level of an applicat
 During this exercise to get more understanding party data model I have performed certain tasks.
 I have chosen contact of myself from my phone and created JSON data for it this step will help me to analyze the data and store it in key-value pair form as we do in map. Also, JSON is mostly used as body and return responses in API. In the next step stored the JSON data into the ofbiz DB by creating insert statements. Also created certain select queries to return the desired data. Repeat the same process on friend's data.
 
-***
 
-`{
+{
   "name": "Lakhan Dhakad",
   "contactNo": "7898912018",
   "gender": "M",
@@ -37,22 +36,22 @@ I have chosen contact of myself from my phone and created JSON data for it this 
     }
   ]
 }
-`
+
 ## Insert Queries
 SQL’s
 
 SQL for party with person type:
-INSERT INTO PARTY
+`INSERT INTO PARTY
             (PARTY_ID,
              PARTY_TYPE_ID,
              STATUS_ID)
 VALUES     ("100",
             "PERSON",
             "PARTY_ENABLED") 
-
+`
 
 SQL to create value in table person
-INSERT INTO PERSON
+'INSERT INTO PERSON
             (PARTY_ID,
              SALUTATION,
              FIRST_NAME,
@@ -64,8 +63,7 @@ VALUES      ("100",
              "LAKHAN",
              "DHAKAD",
              "M",
-             "SOFTWARE ENGINEER") 
-
+             "SOFTWARE ENGINEER") '
 
 SQL to create Contact Mech For e-mail
 INSERT INTO CONTACT_MECH
