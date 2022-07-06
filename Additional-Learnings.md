@@ -8,5 +8,9 @@
 ## GitHub Wiki History
 ## Enumeration
 ## Nomenclature
+> Nomenclature is rules/format of naming.
+> > In code the nomenclature is important part of good practices in programming.
+> > The certain standard have been followed by in nomenclature.
+> > 
 ## Extensiblity
 ## ONDS(Open Network for Digital Commerce)
