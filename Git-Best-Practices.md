@@ -7,15 +7,40 @@
 * 
 # What would happen if anyone doesn't follow this?
 * 
-# So, Now we are pretty much sure why we should know and use the best practices of git.
+## So, Now we are pretty much sure why we should know and use the best practices of git.
 # Different Best Practices.
-* Make incremental, Small changes.
-* Keep commits atomic.
-* Develop using branches.
-* Write descriptive commit messages.
-* Code reviews.
-* Identify a branching strategy.
-* Avoid rewriting the master’s history.
-* Keep the branched updated from the production or main branch.
-* Know the tool.
+##  Make incremental, Small changes.
+> > Implement the feature in small parts and commit the changes and it will be easy to manage merge.
+##  Keep commits atomic.
+> > Keep the commit's small is one part and other one is commit should be atomic i.e. one commit should have similar type of changes like backend implementation, Frontend implementation, Data changes and etc. 
+##  Develop using branches.
+> > Branching is good concept when you are working in a team. The team can manage multiple branches which will speed up the development process.
+##  Write descriptive commit messages.
+> > The Code can explain it's story but for that you must know its back story and for that good summarised form of your code changes can make too much difference.
+##  Code reviews.
+> > The evaluation of everything is important and when it come to the code it is code review you can have thoughts of other and corner cases which someone others 
+##  Identify a branching strategy.
+> > * Centralized workflow: Teams use only a single repository and commit directly to the main branch.
+> > * Feature branching: Teams use a new branch for each feature and don’t commit directly to the main branch.
+> > * GitFlow: An extreme version of feature branching in which development occurs on the develop branch, moves to a release branch, and merges into the main branch.
+> > * Personal branching: Similar to feature branching, but rather than develop on a branch per feature, it’s per developer. Every user merges to the main branch when they complete their work.
+##  Avoid rewriting the master’s history.
+> > * Your commits must contain your changes nothing else even a identation of other line of code.
+##  Keep the branched updated from the production or main branch.
+> > When you  are working on seprate your branch must be latest from master or release branch as it can minimize the count of conflicts.
+##  Know the tool.
+> > To know 
+# 10 Most Commonly Used git Commands.
+1. git init.
+2. git clone.
+3. git branch.
+4. git checkout.
+5. git add.
+6. git commit.
+7. git push.
+8. git pull.
+9. git merge
+10. git status.
+
+
 
