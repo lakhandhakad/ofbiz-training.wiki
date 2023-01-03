@@ -41,6 +41,12 @@
 8. git pull.
 9. git merge
 10. git status.
+# Opinions of people who working since long time.
+* Must not set password permanently so you can check what you are committing.
+* Always work on the latest source code.
+* If you are shadow then you must check configs
+* You should review the files that are modified in your commit.
+* 
 
 
 
