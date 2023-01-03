@@ -4,32 +4,32 @@
 # Why do we need to know about the best practices of git.
 * It is easy to manage our code and streamline development.
 * Comes very important when you're working in a team.
-* 
 # What would happen if anyone doesn't follow this?
-* 
+* If someone doesn't follow the best practices or good practices of git can lead to hectic situations when working with multiple people.
+* One person's work can affect another person's work.
 ## So, Now we are pretty much sure why we should know and use the best practices of git.
 # Different Best Practices.
 ##  Make incremental, Small changes.
-> > Implement the feature in small parts and commit the changes and it will be easy to manage merge.
+> > Implement the feature in small parts and commit the changes and it will be easy to manage the merge.
 ##  Keep commits atomic.
-> > Keep the commit's small is one part and other one is commit should be atomic i.e. one commit should have similar type of changes like backend implementation, Frontend implementation, Data changes and etc. 
+> > Keep the commits small in one part and another one is that the commit should be atomic i.e. one commit should have similar types of changes like backend implementation, Frontend implementation, Data changes and etc. 
 ##  Develop using branches.
-> > Branching is good concept when you are working in a team. The team can manage multiple branches which will speed up the development process.
+> > Branching is a good concept when you are working in a team. The team can manage multiple branches which will speed up the development process.
 ##  Write descriptive commit messages.
-> > The Code can explain it's story but for that you must know its back story and for that good summarised form of your code changes can make too much difference.
+> > The Code can explain its story but for that, you must know its back story and for that good summarised form of your code changes can make too much difference which can be written as a commit message.
 ##  Code reviews.
-> > The evaluation of everything is important and when it come to the code it is code review you can have thoughts of other and corner cases which someone others 
+> > The evaluation of everything is important and when it comes to the code it is code review you can have thoughts of other and corner cases which someone others 
 ##  Identify a branching strategy.
 > > * Centralized workflow: Teams use only a single repository and commit directly to the main branch.
 > > * Feature branching: Teams use a new branch for each feature and don’t commit directly to the main branch.
 > > * GitFlow: An extreme version of feature branching in which development occurs on the develop branch, moves to a release branch, and merges into the main branch.
-> > * Personal branching: Similar to feature branching, but rather than develop on a branch per feature, it’s per developer. Every user merges to the main branch when they complete their work.
+> > * Personal branching: Similar to feature branching, but rather than develop on a branch per feature, it’s per developer. Every user merges with the main branch when they complete their work.
 ##  Avoid rewriting the master’s history.
-> > * Your commits must contain your changes nothing else even a identation of other line of code.
+> > Your commits must contain your changes and nothing else even an indentation of other lines of code. It decreases the purpose of authorship of commits.
 ##  Keep the branched updated from the production or main branch.
-> > When you  are working on seprate your branch must be latest from master or release branch as it can minimize the count of conflicts.
+> > When you are working on separate your branch must be the latest from the master or release branch as it can minimize the count of conflicts.
 ##  Know the tool.
-> > To know 
+> > To understand and use the tool you must know its capabilities. It makes the developer's life very easy to manage the repository. 
 # 10 Most Commonly Used git Commands.
 1. git init.
 2. git clone.
