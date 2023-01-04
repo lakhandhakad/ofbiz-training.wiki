@@ -27,7 +27,7 @@
 ##  Avoid rewriting the master’s history.
 > > Your commits must contain your changes and nothing else even an indentation of other lines of code. It decreases the purpose of authorship of commits.
 ##  Keep the branched updated from the production or main branch.
-> > When you are working on separate your branch must be the latest from the master or release branch as it can minimize the count of conflicts.
+> > When you are working on separating your branch must be the latest from the master or release branch as it can minimize the count of conflicts.
 ##  Know the tool.
 > > To understand and use the tool you must know its capabilities. It makes the developer's life very easy to manage the repository. 
 # 10 Most Commonly Used git Commands.
@@ -41,12 +41,12 @@
 8. git pull.
 9. git merge
 10. git status.
-# Opinions of people who working since long time.
+# Opinions of other developers in the office.
 * Must not set password permanently so you can check what you are committing.
 * Always work on the latest source code.
 * If you are shadow then you must check configs
 * You should review the files that are modified in your commit.
-* 
+
 
 
 
